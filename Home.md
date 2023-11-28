@@ -1,6 +1,6 @@
 Welcome to the Geckos DataVisor wiki!
 
-1. Core concept:
+# 1. Core concept:
 ```mermaid
 flowchart LR
   be_server[Backend Server - Golang]
