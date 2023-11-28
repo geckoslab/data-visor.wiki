@@ -12,11 +12,6 @@ flowchart LR
   mongodb((MongoDB))
   mysql((MySQL))
 
-  web_ui --> be_server
-  desktop_app --> be_server
-  mobile_app --> be_server
-
-  be_server --> postgresql
-  be_server --> mongodb
-  be_server --> mysql
+  web_ui & desktop_app & mobile_app --> be_server
+  be_server --> postgresql & mongodb & mysql
 ```
